@@ -1,0 +1,17 @@
+# Dependencias para el proyecto Pipeline con Manejo de Errores
+
+# Logging y monitoreo
+coloredlogs==15.0.1  # Logs coloreados para mejor visualización
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Utilidades
+python-dotenv==1.0.0  # Manejo de variables de entorno
+requests==2.31.0      # Para simular llamadas HTTP
+tenacity==8.2.3       # Biblioteca de retry avanzada
+
+# Opcional: Para ejemplos avanzados
+redis==5.0.1          # Para implementar circuit breaker distribuido (opcional)
+prometheus-client==0.19.0  # Para métricas (opcional)
