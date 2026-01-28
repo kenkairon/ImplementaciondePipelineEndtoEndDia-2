@@ -1,7 +1,7 @@
 # Pipeline Básico con Manejo de Errores
 | Autor            | Fecha        | Día |
 |------------------|--------------|----------|
-| **Carlos Vásquez** |27 Enero 2026 | 5| 
+| **Carlos Vásquez** |28 Enero 2026 | 2| 
 ## Descripción
 
 Este ejercicio tiene como objetivo diseñar e implementar un pipeline básico de procesamiento de datos con manejo robusto de errores. Aprenderás a crear pipelines resilientes que puedan manejar fallos de manera apropiada, implementar estrategias de recuperación y tomar decisiones sobre cuándo reintentar operaciones fallidas.
